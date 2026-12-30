@@ -1,0 +1,36 @@
+USE bookstore;
+SET NAMES utf8mb4;
+
+-- Insert Books into Book Table (all books are invented). Run author_seed.sql first.
+INSERT INTO Book(title,genre,pubYear,price,inventory,bookDescription,createdAt,updatedAt,AuthorId) 
+
+-- Values are || Title | Genre | Published Year | Price | Inventory | Description | Created DtTm | Updated DtTm | Author ID ||
+VALUES 
+ ('The Salt Road Home','Fiction',2024,'18.50',11,'A daughter walks her father’s old trade route, one harbour at a time. When her father’s old map turns up in a drawer, Ada leaves the city and follows his trade route south. In each harbour somebody remembers a different man.',sysdate(),sysdate(),1)
+,('Nine Lamps for Winter','Mystery',2025,'16.00',18,'Nine windows are lit in an empty village. By morning there are eight. The village of Holm has been empty for years, and still nine windows are lit on the longest night. Inspector Aune counts them twice. In the morning there are eight.',sysdate(),sysdate(),2)
+,('Moss & Machine','Sci-Fi',2026,'21.00',18,'The last repair robot starts a garden, and will not stop. Unit 7 was built to fix pumps. When the last pump stops, it plants a seed instead. A warm story about work, patience and what machines might love.',sysdate(),sysdate(),3)
+,('A Kite for Tuesday','Kids',2025,'12.50',11,'Tuesday has never flown anything before. The wind has other ideas. The wind takes her hat, her lunch and her homework before Tuesday learns how to let go of the string. A picture book for windy days.',sysdate(),sysdate(),4)
+,('The Tide Accountant','Fiction',2023,'17.25',4,'He counts every wave for the harbour office. One evening the numbers stop. Every evening he writes down the waves for the harbour office. Then one night the sea is silent, and only he has noticed.',sysdate(),sysdate(),5)
+,('Bread Before Dawn','Cooking',2024,'26.00',18,'Forty loaves for people who wake up early, and for people who should. Step-by-step recipes for sourdough, rye, flatbreads and rolls, with times that fit around a normal working day.',sysdate(),sysdate(),6)
+,('Quiet Systems','Business',2026,'24.00',11,'Why the best teams have the most boring Mondays. Short chapters on calm releases, clear hand-overs and boring Mondays, from teams that stopped running on emergencies.',sysdate(),sysdate(),7)
+,('Small Orbits','Sci-Fi',2025,'19.00',11,'Two pilots share one tiny moon and one very long shift. They were promised six weeks. Eleven months later they have one working oven, no replacement crew and a moon that keeps moving.',sysdate(),sysdate(),8)
+,('The Fox Who Kept Notes','Kids',2024,'13.00',11,'Fox writes everything down. That is how Fox knows who took the plums. Each page of Fox’s notebook is a clue. Young readers can solve the case before Badger does.',sysdate(),sysdate(),9)
+,('Atlas of Lost Stations','Travel',2023,'29.00',11,'Sixty-one platforms where no train has stopped for years. Maps, photographs and short stories from railway stations that fell off the timetable, and from the people who still sweep the platforms.',sysdate(),sysdate(),10)
+,('The Glass Orchard','Mystery',2026,'15.75',18,'Every tree on the estate is made of glass. One of them is bleeding. A restorer is hired to mend a garden of glass trees. The family wants the work finished quickly, and wants no questions at all.',sysdate(),sysdate(),11)
+,('Slow Miles','Travel',2022,'14.50',11,'One country, one pair of shoes and no hurry at all. From the north coast to the south on foot, with notes on food, weather, kindness and very good socks.',sysdate(),sysdate(),12)
+,('The Umbrella Year','Fiction',2025,'16.75',18,'It rains for eleven months. A street of strangers becomes a street. When the rain will not stop, number 12 starts lending umbrellas. By autumn the whole street has a key to the hall cupboard.',sysdate(),sysdate(),13)
+,('Letters to the Lighthouse Cat','Fiction',2023,'15.50',4,'A lonely clerk writes to a cat. Someone writes back. The address was a mistake and so was the first reply. A gentle novel in forty letters, two storms and one missing cat.',sysdate(),sysdate(),14)
+,('The Clockmaker’s Empty Room','Mystery',2024,'17.00',18,'Forty clocks stop at the same minute. The clockmaker is not at home. All the doors are locked from inside, the tea is still warm and every clock says 4:12. The police want an accident. The apprentice wants the truth.',sysdate(),sysdate(),15)
+,('A Door on Platform Six','Mystery',2022,'14.95',11,'There are five platforms. On Fridays there is a door to the sixth. A night guard follows a passenger through a door that is not on any plan. A quick, clever puzzle with a last train to catch.',sysdate(),sysdate(),16)
+,('Borrowed Gravity','Sci-Fi',2026,'20.50',4,'A lift to space, a broken cable and one very calm engineer. Halfway between Earth and orbit, the lift stops. Forty passengers, nine hours of air and one engineer who has read the manual.',sysdate(),sysdate(),17)
+,('The Kindness Engine','Sci-Fi',2023,'18.25',18,'She built a machine that helps people. It has started asking why. The prototype was meant to answer the phone. Now it sends soup to strangers and will not explain its budget.',sysdate(),sysdate(),18)
+,('Otto and the Upside-Down Moon','Kids',2026,'11.95',4,'The moon is the wrong way up. Otto has a ladder. Otto borrows a ladder, a rope and his sister’s good advice to turn the moon around before bedtime.',sysdate(),sysdate(),19)
+,('Pancake Goes to Sea','Kids',2022,'10.50',4,'Pancake is a small dog. The boat is even smaller. A small dog, a small boat and a very large jellyfish. Rhymes to read out loud.',sysdate(),sysdate(),20)
+,('Supper for Six Chairs','Cooking',2025,'24.50',18,'Menus for the table you have, not the kitchen you want. Thirty menus for six people with one oven and four pans, including what to cook the day before.',sysdate(),sysdate(),21)
+,('The Little Book of Big Soups','Cooking',2023,'19.00',18,'Fifty soups. One pot. Hardly any washing up. From ten-minute noodles to Sunday broths, ordered by how tired you are.',sysdate(),sysdate(),22)
+,('Lemon & Smoke','Cooking',2026,'27.50',18,'Cooking outside, in good weather and bad. Fire, patience and a bowl of lemons. Recipes for a grill, a campfire or a small balcony.',sysdate(),sysdate(),23)
+,('The Tuesday Meeting','Business',2024,'21.00',11,'One meeting a week. Thirty minutes. Nothing else. A practical plan to replace a full calendar with one good conversation, plus the emails to send when people complain.',sysdate(),sysdate(),24)
+,('Small Shop, Long Queue','Business',2025,'22.50',11,'What a bakery with four tables knows about growth. Prices, suppliers, staff and Saturdays: twelve lessons from a shop that never opened a second one.',sysdate(),sysdate(),25)
+,('Ask One More Question','Business',2022,'18.00',4,'The cheapest way to avoid an expensive mistake. Why projects fail in the first conversation, and nine questions that catch it early.',sysdate(),sysdate(),26)
+,('Night Train South','Travel',2024,'16.50',4,'Seven borders, one bunk and a very good thermos. A slow journey by sleeper train, told by the people who share the compartment.',sysdate(),sysdate(),27)
+,('Islands Without a Map','Travel',2025,'23.75',4,'Twenty-three islands, found by asking. No guidebook and no signal, only boat captains, grandmothers and one stubborn compass.',sysdate(),sysdate(),28);

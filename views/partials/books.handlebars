@@ -1,0 +1,6 @@
+<div class="grid">
+{{#each books}}
+  <article class="bk"><a href="/book/{{id}}"><div class="pic"><img class="cover" src="{{cover}}" width="200" height="300" alt="Cover of {{title}}" loading="lazy"></div><h3>{{title}}</h3><p class="by">{{author}}</p>{{> stars}}</a>
+  <div class="buy"><span class="price">{{priceText}}</span><button class="btn sm cart-button" value="{{id}}" aria-label="Add {{title}} to cart">Add to cart</button></div></article>
+{{/each}}
+</div>

@@ -1,0 +1,8 @@
+<main class="in plain"><h1>Checkout</h1><form class="pay" method="post" action="/checkout"><div>{{#if error}}<p class="err" role="alert">{{error}}</p>{{/if}}<p class="note">This is a demo order. Nothing is paid or sent, so please keep the example address.</p>
+<div class="form">
+<label class="all">Street<input name="addressLine1" value="{{form.addressLine1}}" maxlength="100" required></label>
+<label class="all">Apartment (optional)<input name="addressLine2" value="{{form.addressLine2}}" maxlength="100"></label>
+<label>City<input name="city" value="{{form.city}}" maxlength="100" required></label>
+<label>State<input name="state" value="{{form.state}}" maxlength="100" required></label>
+<label>Postcode<input name="zipCode" value="{{form.zipCode}}" maxlength="20" required></label></div></div>
+<aside class="sum"><h2>Your order</h2>{{#each cart.items}}<div class="row"><span>{{count}} × {{book.title}}</span><span>{{total}}</span></div>{{/each}}<div class="row total"><span>Total</span><span>{{cart.totalText}}</span></div><button class="btn">Place demo order</button></aside></form></main>

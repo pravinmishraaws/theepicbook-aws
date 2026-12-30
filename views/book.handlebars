@@ -1,0 +1,6 @@
+<main class="in">
+{{#with book}}<div class="one"><div class="pic"><img class="cover" src="{{cover}}" width="200" height="300" alt="Cover of {{title}}"></div><div><h1>{{title}}</h1><p class="by">{{author}}</p>{{#if rating}}<p>{{> stars}} <b>{{rating.stars}}</b> from {{rating.readers}} readers</p>{{/if}}<p class="d">{{bookDescription}}</p>
+<dl><dt>Category</dt><dd><a href="/category/{{genre}}">{{genre}}</a></dd><dt>Published</dt><dd>{{pubYear}}</dd><dt>In stock</dt><dd>{{inventory}} {{#if ../few}}left{{else}}copies{{/if}}</dd></dl>
+<div class="go"><span class="price">{{priceText}}</span><button class="btn cart-button" value="{{id}}">Add to cart</button></div></div></div>{{/with}}
+{{#if more}}<section><div class="head"><h2>More like this</h2></div>{{> books books=more}}</section>{{/if}}
+</main>

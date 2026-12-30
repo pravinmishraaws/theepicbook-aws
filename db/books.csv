@@ -1,0 +1,29 @@
+id,title,genre,pubYear,price,inventory,AuthorId
+1,The Salt Road Home,Fiction,2024,18.50,11,1
+2,Nine Lamps for Winter,Mystery,2025,16.00,18,2
+3,Moss & Machine,Sci-Fi,2026,21.00,18,3
+4,A Kite for Tuesday,Kids,2025,12.50,11,4
+5,The Tide Accountant,Fiction,2023,17.25,4,5
+6,Bread Before Dawn,Cooking,2024,26.00,18,6
+7,Quiet Systems,Business,2026,24.00,11,7
+8,Small Orbits,Sci-Fi,2025,19.00,11,8
+9,The Fox Who Kept Notes,Kids,2024,13.00,11,9
+10,Atlas of Lost Stations,Travel,2023,29.00,11,10
+11,The Glass Orchard,Mystery,2026,15.75,18,11
+12,Slow Miles,Travel,2022,14.50,11,12
+13,The Umbrella Year,Fiction,2025,16.75,18,13
+14,Letters to the Lighthouse Cat,Fiction,2023,15.50,4,14
+15,The Clockmaker’s Empty Room,Mystery,2024,17.00,18,15
+16,A Door on Platform Six,Mystery,2022,14.95,11,16
+17,Borrowed Gravity,Sci-Fi,2026,20.50,4,17
+18,The Kindness Engine,Sci-Fi,2023,18.25,18,18
+19,Otto and the Upside-Down Moon,Kids,2026,11.95,4,19
+20,Pancake Goes to Sea,Kids,2022,10.50,4,20
+21,Supper for Six Chairs,Cooking,2025,24.50,18,21
+22,The Little Book of Big Soups,Cooking,2023,19.00,18,22
+23,Lemon & Smoke,Cooking,2026,27.50,18,23
+24,The Tuesday Meeting,Business,2024,21.00,11,24
+25,"Small Shop, Long Queue",Business,2025,22.50,11,25
+26,Ask One More Question,Business,2022,18.00,4,26
+27,Night Train South,Travel,2024,16.50,4,27
+28,Islands Without a Map,Travel,2025,23.75,4,28

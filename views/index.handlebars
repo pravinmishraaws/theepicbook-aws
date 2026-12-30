@@ -1,0 +1,7 @@
+<div class="hero"><div class="in"><div><h1>Your next good book is on this shelf</h1><p>Fiction, mysteries, kids’ books and more, picked by the people who run the shop.</p><a class="btn" href="#new">Shop new books</a><a class="btn line" href="#categories">Browse categories</a></div>
+<div class="stand">{{#each stand}}<a href="/book/{{id}}"><img class="cover" src="{{cover}}" width="200" height="300" alt="{{title}}"></a>{{/each}}</div></div></div>
+<main class="in">
+  <section id="categories"><div class="head"><h2>Find your kind of book</h2></div>{{> categories}}</section>
+  <section id="new"><div class="head"><h2>New books</h2><a href="/gallery">See all books</a></div>{{#if books}}{{> books}}{{else}}<p class="note">The shelves are empty. Load the books first: run <b>npm run db:setup</b> on the server.</p>{{/if}}</section>
+  {{#with pick}}<section><div class="pick"><a href="/book/{{id}}"><img class="cover" src="{{cover}}" width="200" height="300" alt="Cover of {{title}}" loading="lazy"></a><div><h2>{{title}}</h2><p>{{author}}, {{genre}}</p><p class="d">{{bookDescription}}</p>{{#if rating}}<p style="margin-bottom:24px">{{> stars}} <b>{{rating.stars}}</b> from {{rating.readers}} readers</p>{{/if}}<button class="btn cart-button" value="{{id}}">Add to cart, {{priceText}}</button></div></div></section>{{/with}}
+</main>
